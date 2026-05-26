@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pendaftaran - lorsan family</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo"><a href="index.html" style="text-decoration: none; color: inherit;">LORSAN.</a></div>
+        <nav>
+            <ul class="nav-links">
+                <li><a href="index.html#beranda">Beranda</a></li>
+                <li><a href="index.html#tentang">Tentang Kami</a></li>
+                <li><a href="index.html#kegiatan">Kegiatan</a></li>
+                <li><a href="index.html#kontak">Kontak</a></li>
+            </ul>
+        </nav>
+        <div class="menu-toggle" id="mobile-menu">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+        </div>
+    </header>
+
+    <section class="registration-section">
+        <div class="form-container">
+            <h2>Bergabung Bersama Kami</h2>
+            <p>Isi data diri Anda di bawah ini untuk menjadi bagian dari kami.</p>
+            
+            <form id="form-pendaftaran">
+                <div class="form-group">
+                    <label for="nama">Nama Lengkap</label>
+                    <input type="text" id="nama" name="nama" placeholder="Masukkan nama lengkap Anda" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="email">Alamat Email</label>
+                    <input type="email" id="email" name="email" placeholder="contoh@email.com" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="telepon">Nomor WhatsApp</label>
+                    <input type="tel" id="telepon" name="telepon" placeholder="0812xxxxxxx" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="alasan">Mengapa Anda ingin bergabung?</label>
+                    <textarea id="alasan" name="alasan" rows="4" placeholder="Ceritakan sedikit tentang motivasi Anda..." required></textarea>
+                </div>
+
+                <button type="submit" class="btn-primary btn-submit">Kirim Pendaftaran</button>
+            </form>
+        </div>
+    </section>
+
+    <footer id="kontak">
+        <div class="footer-bottom">
+            <p>&copy; 2026 lorsan family. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
